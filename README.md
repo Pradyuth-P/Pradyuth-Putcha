@@ -197,30 +197,6 @@ Features:
 
 ---
 
-📈 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Pradyuth-P&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Pradyuth-P&theme=tokyonight" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pradyuth-P&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-📊 Activity Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pradyuth-P&theme=tokyo-night" />
-</p>
-
----
-
 🤝 Connect With Me
 
 📧 Email: [rpradyuth@gmail.com](mailto:rpradyuth@gmail.com)
